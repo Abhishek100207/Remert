@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "975258556836",
+    "project_id": "remert-e462d",
+    "storage_bucket": "remert-e462d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:975258556836:android:b62526faf6ace541ad8931",
+        "android_client_info": {
+          "package_name": "com.example.remert"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "975258556836-493kadvmausebv02mvh9nvvmbfcmjts3.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.remert",
+            "certificate_hash": "1bf3886f17652ad9fc333410b3186381e6511444"
+          }
+        },
+        {
+          "client_id": "975258556836-c530tmd7neobn3u8l1a05d8a4u73m4vt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD9ieK6uxsyXUr6hYDn_HkLSDyECL6zchE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "975258556836-c530tmd7neobn3u8l1a05d8a4u73m4vt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

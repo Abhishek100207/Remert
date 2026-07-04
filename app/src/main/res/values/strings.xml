@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Remert</string>
+    <string-array name="priority_options">
+        <item>High Priority</item>
+        <item>Medium Priority</item>
+        <item>Low Priority</item>
+    </string-array>
+    <string-array name="snooze_options">
+        <item>5 minutes</item>
+        <item>10 minutes</item>
+        <item>15 minutes</item>
+        <item>30 minutes</item>
+    </string-array>
+    <string-array name="sound_options">
+        <item>Default Sound</item>
+        <item>Chime</item>
+        <item>Alert</item>
+        <item>None</item>
+    </string-array>
+    <string-array name="background_options">
+        <item>Blue (Default)</item>
+        <item>Red</item>
+        <item>Green</item>
+        <item>Yellow</item>
+    </string-array>
+    <string-array name="event_type_options">
+        <item>Reminder</item>
+        <item>Event</item>
+        <item>Birthday</item>
+    </string-array>
+    <string name="default_web_client_id">975258556836-c530tmd7neobn3u8l1a05d8a4u73m4vt.apps.googleusercontent.com.apps.googleusercontent.com</string>
+</resources>

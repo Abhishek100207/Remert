@@ -1,0 +1,18 @@
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="remert_navy_dark">#081B33</color>
+    <color name="remert_navy_primary">#0E2A4D</color>
+    <color name="remert_accent_cyan">#2D76A8</color>
+    <color name="remert_text_silver">#E6E6E6</color>
+
+    <color name="cyan_blue">@color/remert_accent_cyan</color>
+
+    <color name="colorDotBirthday">#FF0000</color>
+    <color name="colorDotEvent">#00FF00</color>
+    <color name="colorDotReminder">#0000FF</color>
+
+    <color name="colorDeleteRed">#D32F2F</color>
+    <color name="adaptive_content">#0E2A4D</color>
+</resources>

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="?android:attr/colorBackground"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/title_sound"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Custom Sounds"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="@color/remert_navy_primary"/>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/recycler_sounds"
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:layout_marginTop="16dp"/>
+    </LinearLayout>
+
+    <com.google.android.material.floatingactionbutton.ExtendedFloatingActionButton
+        android:id="@+id/fab_add_sound"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Add New Sound"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/remert_accent_cyan"
+        app:icon="@android:drawable/ic_input_add"
+        app:iconTint="@color/white"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="16dp"/>
+
+</FrameLayout>

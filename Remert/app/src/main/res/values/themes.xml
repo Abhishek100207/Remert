@@ -1,0 +1,37 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.Remert" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="windowActionBar">false</item>
+        <item name="windowNoTitle">true</item>
+
+        <item name="colorPrimary">@color/cyan_blue</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="android:windowBackground">@color/white</item>
+
+        <item name="colorSurface">@color/light_green_blue</item>
+
+        <item name="colorOnBackground">@color/cyan_blue</item>
+        <item name="colorOnSurface">@color/cyan_blue</item>
+
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Remert.Rounded</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Theme.Remert" parent="Base.Theme.Remert" />
+
+    <style name="ShapeAppearance.Remert.Rounded" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerRadius">16dp</item>
+    </style>
+
+    <style name="CalendarDayHeader">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">?attr/colorOnSurface</item>
+        <item name="android:textSize">12sp</item>
+        <item name="android:paddingBottom">8dp</item>
+    </style>
+
+</resources>

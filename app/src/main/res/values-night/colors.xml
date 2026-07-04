@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="adaptive_content">#FFFFFF</color>
+
+    <color name="remert_navy_primary">#1C3E6E</color>
+    <color name="remert_navy_dark">#000000</color>
+    <color name="remert_text_silver">#E6E6E6</color>
+
+    <color name="remert_accent_cyan">#2D76A8</color>
+</resources>

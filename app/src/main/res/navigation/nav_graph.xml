@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/nav_events">
+
+    <fragment
+        android:id="@+id/nav_events"
+        android:name="com.example.remert.EventsFragment"
+        android:label="Events"
+        tools:layout="@layout/fragment_events" >
+        <action
+            android:id="@+id/actionNavEventsToNavAddEvent"
+            app:destination="@+id/nav_add_event" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_add_event"
+        android:name="com.example.remert.AddEventFragment"
+        android:label="Add Event"
+        tools:layout="@layout/fragment_add_event" >
+        <argument
+            android:name="eventId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_calendar"
+        android:name="com.example.remert.CalendarFragment"
+        android:label="Calendar"
+        tools:layout="@layout/fragment_calendar" />
+
+    <fragment
+        android:id="@+id/nav_settings"
+        android:name="com.example.remert.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings">
+
+        <action
+            android:id="@+id/action_settings_to_profile"
+            app:destination="@id/nav_profile" />
+
+        <action
+            android:id="@+id/action_settings_to_sound"
+            app:destination="@id/nav_notification_sound" />
+
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.example.remert.ProfileFragment"
+        android:label="Edit Profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/nav_notification_sound"
+        android:name="com.example.remert.NotificationSoundFragment"
+        android:label="Notification Sound"
+        tools:layout="@layout/fragment_notification_sound" />
+
+</navigation>
